@@ -8,7 +8,7 @@ from datetime import date, time
 # Configuration
 # -------------------------------
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://hospital-appointment-x31p.onrender.com"
 
 st.set_page_config(
     page_title="Hospital Appointment System",
